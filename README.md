@@ -21,7 +21,15 @@ Message frequency varies. Message and data rates may apply.
 
 ## How we share information
 
-We do not sell or share mobile phone numbers or SMS consent information with third parties or affiliates for their own marketing or promotional purposes. **SMS opt-in consent and records are not shared with third parties or affiliates for marketing purposes.**
+Contact for privacy questions
+If you have any questions about how your personal data is handled, please contact the sender of this message using the consumer contact information provided on this website.
+
+Disclosure and use of consumer data
+
+Your data will not be transferred to external organizations for their own use under any circumstances.
+Only strictly necessary service providers may process data on our behalf.
+Such service providers are bound by contractual confidentiality and data protection obligations.
+They are strictly prohibited from using, retaining, or disclosing consumer data for any purpose beyond the contracted service purpose, including where consumer consent may otherwise be given.
 
 We may use service providers to help operate our messaging program. These providers may access information only as needed to provide services to us and subject to applicable confidentiality and privacy requirements. We may also disclose information when required or permitted by law.
 
